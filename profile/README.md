@@ -16,17 +16,19 @@ Open-sourced under **Apache-2.0**, created and maintained by **[Newvar (`newvar-
 
 ```bash
 # macOS & Linux
-curl -fsSL https://morphz.ai/install.sh | sh -s -- setup
+curl -fsSL https://morphz.dev/install.sh | sh -s -- setup
 ```
 
 ```powershell
 # Windows PowerShell
-irm https://morphz.ai/install.ps1 | iex; morphz setup
+irm https://morphz.dev/install.ps1 | iex; morphz setup
 ```
 
-### Links
+### Ecosystem & Links
 
-- **Website & Docs**: [morphz.ai](https://morphz.ai) · [English](https://morphz.ai/en) · [Documentation](https://morphz.ai/en/docs)
-- **Research & Specs**: [Bilingual Preprint](https://morphz.ai/en/paper) · [Open Technical Standards (4 families, 12 drafts)](https://morphz.ai/en/standards)
+- **Open-Source Runtime & Docs**: [morphz.dev](https://morphz.dev) · [English](https://morphz.dev/en) · [Documentation](https://morphz.dev/en/docs)
+- **Research & Open Standards**: [Bilingual Preprint](https://morphz.dev/en/paper) · [Open Technical Standards (4 families, 12 drafts)](https://morphz.dev/en/standards)
+- **Personal Agent Product (C-end)**: [morphz.ai](https://morphz.ai) ([English](https://morphz.ai/en)) — Web App in closed beta; Mac Desktop coming soon
+- **Developer Cloud Service (B-end)**: [morphz.cloud](https://morphz.cloud) — Managed runtime hosting & cloud infrastructure
 - **Releases**: [GitHub Releases](https://github.com/morphz-ai/morphz/releases) (`morphz` & `morphz-edge` for macOS, Linux, Windows)
-- **Commercial Cloud & Enterprise**: [newvar.ai](https://newvar.ai) · [contact@newvar.ai](mailto:contact@newvar.ai)
+- **Built by Newvar**: [newvar.ai](https://newvar.ai) · [contact@newvar.ai](mailto:contact@newvar.ai)
